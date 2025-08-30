@@ -1,0 +1,65 @@
+.cart{
+    width: 500px;
+    height: 90vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+}
+
+.btn{
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.btn:hover {
+    background-color: #f0f0f0;
+}
+
+.heading{
+    font-size: 40px;
+    font-weight: 600px;
+    font-family: sans-serif;
+    
+}
+
+/* .card{
+    width: 90%;
+    min-height: 60px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 16px;
+} */
+
+.card {
+    width: 90%;
+    border: 1px solid black;
+    margin-top: 16px;
+    background-color: white;
+}
+
+.under-card{
+    display: flex;
+    width: 98%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.question{
+    font-size: 24px;
+    font-weight: bold;
+    font-family: sans-serif;
+    /* margin-left: 10px; */
+}
